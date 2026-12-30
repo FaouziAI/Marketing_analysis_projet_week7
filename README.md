@@ -67,8 +67,8 @@ Un CV faible indique une dispersion relativement faible par rapport à la moyenn
 
 ## 7. Marketing Recommendations
 
-* La campagne qui possede la meilleure moyenne de converions est **Gamma** de 20.28.
-* La campagne la plus stable est **Gamma** avec cv=6.81.
+* La campagne qui possede la meilleure moyenne de converions est **Gamma** de 20.29.
+* La campagne la plus stable est **Gamma** avec cv=6.82.
 * La campagne qui présente le plus de risques en matière de régularité est **Beta** avec cv=37.01.
 * Les dépenses publicitaires n'expliquent pas seules les converions car l'indice de correlation est different de 1 donc il y a d'autres facteurs.
 * On recommande d'optimiser la campagne de **Beta** car il a une moyenne de coversion plus faible (17.71) par rapport les autres avec plus de risque en matiere de stabilite (cv=37.01).
